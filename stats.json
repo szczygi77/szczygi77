@@ -1,0 +1,18 @@
+{
+  "start": "2026-11-08",
+  "end": "2027-01-02",
+  "window": "auto",
+  "cropped": true,
+  "firstActive": "2026-11-26",
+  "lastActive": "2027-01-02",
+  "total": 55,
+  "max": 19,
+  "busiest": {
+    "date": "2026-11-26",
+    "count": 19
+  },
+  "activeDays": 37,
+  "longest": 31,
+  "current": 31,
+  "timezone": "UTC"
+}
